@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { newsItems } from '../data/mockData'
-import { NewsItem } from '../types'
 import { Newspaper, TrendingUp, Calendar, Tag, Bell, Filter } from 'lucide-react'
 
 const News = () => {
